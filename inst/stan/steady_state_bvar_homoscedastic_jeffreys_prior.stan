@@ -65,7 +65,7 @@ model {
   u ~ multi_normal_cholesky(rep_vector(0, k), L_Sigma_u);
   to_vector(beta) ~ normal(theta_beta, Omega_beta_sqrt_diag);
   to_vector(Psi)  ~ normal(theta_Psi,  Omega_psi_sqrt_diag);
-  target += -0.5 * (k + 1) * log_determinant(Sigma_u);
+  target += -(k + 1) * sum(log(diagonal(L_Sigma_u)));
 }
 
 generated quantities {
