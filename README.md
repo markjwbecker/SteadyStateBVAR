@@ -235,11 +235,11 @@ fcst <- forecast(bvar_obj,
                  pi = 0.95, #pi = prediction interval
                  fcst_type = "mean", #mean as point forecast
                  growth_rate_idx = c(4,5), #convert QoQ forecasts to YoY
-                 plot_idx = c(4,5,6),
+                 plot_idx = c(4,5,6), #which variables to plot
                  ss = TRUE, #plot posterior steady-state
                  ss_type = "mean", #mean as point estimate for posterior steady-state
                  ss_ci = 0.99, #99% credible interval for steady-state
-                 show_all = FALSE)
+                 show_all = FALSE) #show all historical data or last 8 years only
 
 #conditional forecasts
 #Toy scenario: inflation gets really high
@@ -267,7 +267,7 @@ irf <- IRF(bvar_obj,
            type="median",
            method="OIRF",
            ci=0.95,
-           growth_rate_idx=c(4,5)) #YoY inflation instead of QoQ
+           growth_rate_idx=c(4,5)) #YoY gdp growth and inflation instead of QoQ
 ```
 
 ## References
