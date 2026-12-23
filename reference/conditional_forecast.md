@@ -131,8 +131,8 @@ bvar_obj <- fit(bvar_obj,
 #> 
 #> SAMPLING FOR MODEL 'steady_state_bvar_homoscedastic_jeffreys_prior' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 7.1e-05 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.71 seconds.
+#> Chain 1: Gradient evaluation took 7e-05 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.7 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -157,10 +157,13 @@ bvar_obj <- fit(bvar_obj,
 #> Chain 1: Iteration: 190 / 200 [ 95%]  (Sampling)
 #> Chain 1: Iteration: 200 / 200 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.019 seconds (Warm-up)
-#> Chain 1:                0.054 seconds (Sampling)
-#> Chain 1:                0.073 seconds (Total)
+#> Chain 1:  Elapsed Time: 0.016 seconds (Warm-up)
+#> Chain 1:                0.042 seconds (Sampling)
+#> Chain 1:                0.058 seconds (Total)
 #> Chain 1: 
+#> Warning: The largest R-hat is NA, indicating chains have not mixed.
+#> Running the chains for more iterations may help. See
+#> https://mc-stan.org/misc/warnings.html#r-hat
 #> Warning: Bulk Effective Samples Size (ESS) is too low, indicating posterior means and medians may be unreliable.
 #> Running the chains for more iterations may help. See
 #> https://mc-stan.org/misc/warnings.html#bulk-ess
@@ -181,36 +184,36 @@ conditions <- data.frame(var = rep(2,8),
 
 #> $forecast
 #>             [,1] [,2]
-#> [1,]  0.14441447    1
-#> [2,] -0.12757620    1
-#> [3,]  0.10365391    1
-#> [4,]  0.04508464    1
-#> [5,] -0.12616706    1
-#> [6,] -0.01333035    1
-#> [7,] -0.06550231    1
-#> [8,] -0.26327988    1
+#> [1,] -0.05200912    1
+#> [2,] -0.03640572    1
+#> [3,] -0.06048413    1
+#> [4,] -0.09910521    1
+#> [5,] -0.27631669    1
+#> [6,] -0.08034512    1
+#> [7,] -0.02264814    1
+#> [8,] -0.13351244    1
 #> 
 #> $lower
 #>           [,1] [,2]
-#> [1,] -1.283297    1
-#> [2,] -1.594437    1
-#> [3,] -1.220475    1
-#> [4,] -1.333708    1
-#> [5,] -1.497314    1
-#> [6,] -1.494692    1
-#> [7,] -1.538898    1
-#> [8,] -1.795598    1
+#> [1,] -1.504493    1
+#> [2,] -1.337011    1
+#> [3,] -1.312363    1
+#> [4,] -1.415059    1
+#> [5,] -1.312549    1
+#> [6,] -1.427734    1
+#> [7,] -1.856743    1
+#> [8,] -1.695726    1
 #> 
 #> $upper
 #>          [,1] [,2]
-#> [1,] 1.553397    1
-#> [2,] 1.202902    1
-#> [3,] 1.624368    1
-#> [4,] 1.453796    1
-#> [5,] 1.414222    1
-#> [6,] 1.431886    1
-#> [7,] 1.554301    1
-#> [8,] 1.269970    1
+#> [1,] 1.243678    1
+#> [2,] 1.201409    1
+#> [3,] 1.399708    1
+#> [4,] 1.324553    1
+#> [5,] 1.065131    1
+#> [6,] 1.248727    1
+#> [7,] 1.726286    1
+#> [8,] 1.258378    1
 #> 
 # }
 ```

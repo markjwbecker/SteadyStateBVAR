@@ -109,8 +109,8 @@ bvar_obj <- fit(bvar_obj,
 #> 
 #> SAMPLING FOR MODEL 'steady_state_bvar_homoscedastic_jeffreys_prior' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 4.5e-05 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.45 seconds.
+#> Chain 1: Gradient evaluation took 4.2e-05 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.42 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -135,9 +135,9 @@ bvar_obj <- fit(bvar_obj,
 #> Chain 1: Iteration: 90 / 100 [ 90%]  (Sampling)
 #> Chain 1: Iteration: 100 / 100 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.011 seconds (Warm-up)
-#> Chain 1:                0.009 seconds (Sampling)
-#> Chain 1:                0.02 seconds (Total)
+#> Chain 1:  Elapsed Time: 0.01 seconds (Warm-up)
+#> Chain 1:                0.007 seconds (Sampling)
+#> Chain 1:                0.017 seconds (Total)
 #> Chain 1: 
 #> Warning: The largest R-hat is NA, indicating chains have not mixed.
 #> Running the chains for more iterations may help. See
@@ -158,8 +158,8 @@ summary(bvar_obj)
 #> beta
 #> --------------------------------------------------------------------------------         
 #>           Var1  Var2
-#>   Var1.l1 0.04 -0.01
-#>   Var2.l1 0.04 -0.08
+#>   Var1.l1 0.05 -0.03
+#>   Var2.l1 0.08 -0.06
 #> --------------------------------------------------------------------------------
 #> 
 #> 
@@ -174,8 +174,8 @@ summary(bvar_obj)
 #> Sigma_u
 #> --------------------------------------------------------------------------------      
 #>         Var1  Var2
-#>   Var1  2.39 -0.67
-#>   Var2 -0.67  1.22
+#>   Var1  2.15 -0.25
+#>   Var2 -0.25  0.96
 #> --------------------------------------------------------------------------------
 #> 
 # }
